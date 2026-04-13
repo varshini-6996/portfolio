@@ -1,0 +1,57 @@
+/* ---------- TAILWIND MUST BE ON TOP ---------- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- RESET ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* fixes weird shifting */
+}
+
+/* ---------- BASE ---------- */
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---------- ROOT ---------- */
+#root {
+  min-height: 100vh;
+}
+
+/* ---------- FIX DEFAULT ELEMENTS ---------- */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- OPTIONAL (remove if you hate grids) ---------- */
+/* DELETE THIS ENTIRE BLOCK IF YOU DON'T WANT GRID BACKGROUND */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image:
+    linear-gradient(to right, rgba(99, 102, 241, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.05) 1px, transparent 1px);
+}
